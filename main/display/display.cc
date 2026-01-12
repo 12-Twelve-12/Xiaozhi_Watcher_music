@@ -1,3 +1,5 @@
+#include "display.h"
+
 #include <esp_log.h>
 #include <esp_err.h>
 #include <string>
@@ -43,6 +45,10 @@ void Display::SetEmotion(const char* emotion) {
 void Display::SetChatMessage(const char* role, const char* content) {
     ESP_LOGW(TAG, "Role:%s", role);
     ESP_LOGW(TAG, "     %s", content);
+}
+
+void Display::SetMusicInfo(const char* song_name) {
+    ESP_LOGW(TAG, "SetMusicInfo: %s", song_name);
 }
 
 void Display::SetTheme(Theme* theme) {
